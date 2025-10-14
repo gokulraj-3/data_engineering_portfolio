@@ -14,9 +14,9 @@ Optimize clustering keys and query performance
 
 Resources:
 
-Snowflake Tutorials (Official)
+Snowflake Tutorials (Official) - https://docs.snowflake.com/en/user-guide/tutorials
 
-Snowflake + AWS ETL Example
+Snowflake + AWS ETL Example - https://quickstarts.snowflake.com/guide/data_ingest_with_aws_glue/index.html
 
 🐍 2. Python Projects
 ⚙️ A. ETL Pipeline Automation Framework
@@ -34,9 +34,9 @@ Config-driven ingestion
 
 Resources:
 
-Snowflake Python Connector Docs
+Snowflake Python Connector Docs - https://docs.snowflake.com/en/user-guide/python-connector
 
-ETL with Python Tutorial (DataCamp)
+ETL with Python Tutorial (DataCamp) -https://www.datacamp.com/tutorial/etl-pipeline-python
 
 ☁️ 3. AWS Projects
 🧠 A. Financial Transaction Data Lake
@@ -56,9 +56,9 @@ Querying with Athena
 
 Resources:
 
-AWS Data Lake Foundation Workshop
+AWS Data Lake Foundation Workshop - https://catalog.us-east-1.prod.workshops.aws/workshops/4f33c3b2-0f45-4b74-a8c3-8a1b11ff0e7d/en-US
 
-AWS Glue Tutorials
+AWS Glue Tutorials - https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html
 
 🧮 4. SQL Projects
 📊 A. Investment Portfolio Performance Analysis
@@ -75,9 +75,9 @@ Stored procedures for data validation
 
 Resources:
 
-Mode SQL Tutorial
+Mode SQL Tutorial - https://mode.com/sql-tutorial/
 
-LeetCode SQL Interview Prep
+LeetCode SQL Interview Prep - https://leetcode.com/problemset/database/
 
 🏗️ 5. Data Modeling Projects
 🧱 A. Insurance Claims Data Mart
@@ -94,9 +94,9 @@ Historical tracking with SCD Type 2
 
 Resources:
 
-Data Modeling Guide
+Data Modeling Guide - https://www.kimballgroup.com/category/design-tips/
 
-dbdiagram.io Tool
+dbdiagram.io Tool - https://dbdiagram.io
 
 ⚙️ 6. System Design for Data Engineering
 🏦 A. Real-Time Fraud Detection Pipeline
@@ -116,9 +116,9 @@ SNS alerts security teams
 
 Resources:
 
-System Design for Data Engineers (YouTube – Sundog Education)
+System Design for Data Engineers (YouTube – Sundog Education) - https://www.youtube.com/watch?v=8MNqvRZoMfE
 
-Kafka Architecture Notes (Confluent Blog)
+Kafka Architecture Notes (Confluent Blog) - https://www.confluent.io/blog/event-driven-architecture-best-practices/
 
 🧠 7. End-to-End Capstone Project
 📈 Financial Data Analytics Platform
