@@ -1,6 +1,6 @@
 # Finance Data Engineering Portfolio
 
-This repository contains enterprise-grade data engineering projects targeting financial domain applications.
+This repository contains enterprise-grade data engineering projects.
 
 Projects included:
 - 01 Snowflake Trade Warehouse
